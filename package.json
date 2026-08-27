@@ -1,0 +1,14 @@
+{
+  "name": "revvel-dark-run",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Twin/trio runner that does not use GitHub Actions. For Copilot billing locks and other GitHub-down days.",
+  "scripts": {
+    "dark": "node src/dark-run.mjs",
+    "twins": "node src/run.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
