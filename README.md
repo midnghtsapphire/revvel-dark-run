@@ -1,5 +1,9 @@
 # Revvel Dark Run
 
+
+<!-- AUTO-PACKAGE-BADGES:START -->
+
+<!-- AUTO-PACKAGE-BADGES:END -->
 Temporary home while GitHub Actions is locked (Copilot billing ticket). Same OpenRouter + xAI keys. **No Actions, no Copilot, no Codex cloud.**
 
 When the ticket closes, keep using this anytime GitHub-hosted jobs freeze. `revvel-twin-run` is the GitHub method; this is the off-GitHub method.
